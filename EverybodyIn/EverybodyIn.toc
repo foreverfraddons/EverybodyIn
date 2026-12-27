@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: |cffe0a87fEverybody In|r
+## Notes: Your party and raids of 10, 20 and 40, each with its own layout. Who is hurt, far, dead, summoned or not ready, at a glance.
+## Author: Fatedfr
+## Version: 0.1.0
+## SavedVariables: EverybodyInDB
+## IconTexture: Interface\AddOns\EverybodyIn\Media\icon
+## OptionalDeps: CommandCenter
+## X-License: All rights reserved
+
+Kit\Core.lua
+Kit\Widgets.lua
+Kit\Arrange.lua
+Kit\Window.lua
+Kit\Auras.lua
+Frame.lua
+Clicks.lua
+Main.lua

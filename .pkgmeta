@@ -1,0 +1,9 @@
+package-as: EverybodyIn
+
+move-folders:
+  EverybodyIn/EverybodyIn: EverybodyIn
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
